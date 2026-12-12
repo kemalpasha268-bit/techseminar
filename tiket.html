@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tiket – TechSeminar</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header id="nav"></header><main>
+<section class="wrap" id="formSec"><h1>Pendaftaran dan Pemesanan Tiket</h1>
+<form id="form" class="card form" novalidate>
+<label for="nama">Nama lengkap</label><input id="nama" autocomplete="name"><small class="err" id="e-nama"></small>
+<label for="email">Email</label><input id="email" type="email"><small class="err" id="e-email"></small>
+<label for="wa">Nomor WhatsApp</label><input id="wa" type="tel" placeholder="081234567890"><small class="err" id="e-wa"></small>
+<label for="instansi">Asal instansi/kampus</label><input id="instansi"><small class="err" id="e-instansi"></small>
+<label for="kategori">Kategori tiket</label><select id="kategori"><option value="">-- Pilih kategori --</option></select><small class="err" id="e-kategori"></small>
+<label for="jumlah">Jumlah tiket (1–10)</label><input id="jumlah" type="number" min="1" max="10" value="1"><small class="err" id="e-jumlah"></small>
+<p>Harga per tiket: <b id="harga">Rp0</b></p><p class="tot">Total pembayaran: <b id="total">Rp0</b></p>
+<button class="btn" type="submit">Pesan Tiket</button></form></section>
+<section class="wrap"><div id="bukti" class="card ticket" hidden></div></section>
+<section class="wrap" id="pesertaSec"><h2>Daftar Peserta Terdaftar</h2><input id="cari" placeholder="Cari nama atau nomor tiket" aria-label="Cari peserta"><p id="ringkas"></p>
+<div class="scroll"><table><thead><tr><th>No</th><th>No. Tiket</th><th>Nama</th><th>Instansi</th><th>Kategori</th><th>Jml</th><th>Total</th><th>Aksi</th></tr></thead><tbody id="tb"></tbody></table></div>
+<p id="kosong">Belum ada peserta. Pesan tiket lewat formulir di atas.</p></section></main><footer id="foot"></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/main.js"></script><script src="js/tiket.js"></script></body></html>
